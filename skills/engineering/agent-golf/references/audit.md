@@ -1,6 +1,7 @@
 # Codebase token-efficiency audit
 
-Score the current codebase against the patterns in `../SKILL.md`. Run real queries and cite actual files. Don't guess.
+Score the current codebase against the patterns in `../SKILL.md`. Run real
+queries and cite actual files. Don't guess.
 
 ## Steps
 
@@ -16,23 +17,26 @@ Score the current codebase against the patterns in `../SKILL.md`. Run real queri
    - Is there a single large doc that gets loaded on every lookup?
    - Are docs split by concern, so an agent can grab only what it needs?
 4. **Architecture context**
-   - Is there a clear architecture overview, linked from `AGENTS.md`/`CLAUDE.md`?
+   - Is there a clear architecture overview, linked from
+     `AGENTS.md`/`CLAUDE.md`?
    - Do names reveal module boundaries?
 5. **Localization**
-   - Is external data (issues, specs) available as local markdown, or does every lookup go through an MCP or API?
+   - Is external data (issues, specs) available as local markdown, or does every
+     lookup go through an MCP or API?
 
 ## Output
 
-| Category | Score | Findings | Recommendations |
-|---|---|---|---|
-| Tool Accessibility | /5 | | |
-| File Structure | /5 | | |
-| Documentation | /5 | | |
-| Architecture Context | /5 | | |
-| Localization | /5 | | |
-| **Total** | **/25** | | |
+| Category             | Score   | Findings | Recommendations |
+| -------------------- | ------- | -------- | --------------- |
+| Tool Accessibility   | /5      |          |                 |
+| File Structure       | /5      |          |                 |
+| Documentation        | /5      |          |                 |
+| Architecture Context | /5      |          |                 |
+| Localization         | /5      |          |                 |
+| **Total**            | **/25** |          |                 |
 
 Then add:
+
 - **Top 3 friction points**: where agents waste the most tokens.
 - **Quick wins**: changes that help right away.
 - **Long-term improvements**: structural changes.
